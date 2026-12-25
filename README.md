@@ -1,16 +1,18 @@
-## Hi there 👋
+# Good evening, I'm Burns5858 🐛
 
-<!--
-**Burns5858/Burns5858** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Site reliability engineer · Building CLI tools
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java & Kotlin, PHP, Python & pandas, C, SQL, Python & SQL, Python, Go & Rust
+- 🔭 Currently building a static site generator
+- 🌱 Learning Korean and English
+- 📍 Based in Brno, Czechia
+- 💬 Ask me about distributed systems
+- Enjoys meditation
+- Weekends are for side projects and long walks
+- web performance
+- Linux
+- debugging
+- 📚 Learning Zig and Bash
+- 🧪 Exploring Python
+- 🔨 Building a tiny web service
+- German & Hindi speaker
